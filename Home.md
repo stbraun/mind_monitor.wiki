@@ -4,7 +4,7 @@ This project provides some simple tools to work with a MindWave headset. It is -
 
 Currently data can be retrieved via Think Gear Connector, stored into a MongoDB database, and visualized as a line graph.
 
-Hopefully more modules will become available over time increasing flexibility and quality.
+Hopefully more modules will become available over time increasing flexibility and quality. See [[further development|Further development]]
 
 * * *
 
