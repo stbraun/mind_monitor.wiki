@@ -1,6 +1,6 @@
 ## Some ideas for further development
 
-### Refactor module to provider more flexibility
+### Refactor module to provide more flexibility
 
 Clean interfaces between sampling, storing, visualization, and control shall help with faster setup of experiments.
 
